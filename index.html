@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matopiba Pet &amp; Utilidades — Seu pet, sua casa, tudo em um só lugar</title>
+<meta name="description" content="Tudo para seu pet e sua casa em um só lugar: produtos pet, utilidades, cozinha e decoração com entrega rápida e compra protegida. Matopiba Pet &amp; Utilidades.">
+<link rel="canonical" href="https://matopibapetutilidades.com.br/">
+<link rel="icon" type="image/svg+xml" href="https://matopiba-pet.pages.dev/assets/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matopiba Pet &amp; Utilidades">
+<meta property="og:title" content="Matopiba Pet &amp; Utilidades — Seu pet, sua casa, tudo em um só lugar">
+<meta property="og:description" content="Produtos para seu pet e sua casa, com entrega rápida e compra protegida.">
+<meta property="og:url" content="https://matopibapetutilidades.com.br/">
+<meta property="og:image" content="https://matopibapetutilidades.com.br/https://matopiba-pet.pages.dev/assets/capa.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hd">
+  <a class="brand" href="#inicio" aria-label="Matopiba Pet e Utilidades">
+    <svg class="paw" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><ellipse cx="5.2" cy="11" rx="2" ry="2.6" transform="rotate(-18 5.2 11)"/><ellipse cx="9" cy="7.6" rx="2.1" ry="2.8" transform="rotate(-6 9 7.6)"/><ellipse cx="15" cy="7.6" rx="2.1" ry="2.8" transform="rotate(6 15 7.6)"/><ellipse cx="18.8" cy="11" rx="2" ry="2.6" transform="rotate(18 18.8 11)"/></svg>
+    <span class="logo">MATOPIBA<small>PET &amp; UTILIDADES</small></span>
+  </a>
+  <button class="cart-btn" id="openCart" type="button">Carrinho · <span id="cartCount">0</span></button>
+</header>
+
+<section class="hero" id="inicio">
+  <img class="hero-img" src="https://matopiba-pet.pages.dev/assets/capa.webp" alt="Golden retriever e gato cinza em sala aconchegante — Matopiba Pet e Utilidades">
+  <div class="hero-ov">
+    <h1>SEU PET.<br>SUA <em>CASA.</em></h1>
+    <p>Tudo em um só lugar — sem sair de casa.</p>
+    <a class="btn-lima" href="#ofertas">Comprar agora →</a>
+  </div>
+</section>
+
+<nav class="tiles" aria-label="Categorias">
+  <button class="tile" type="button" data-cat="pet"><img src="https://matopiba-pet.pages.dev/assets/cat-pet.jpg" alt="Cachorro sorrindo"><span>PET</span><i>→</i></button>
+  <button class="tile" type="button" data-cat="casa"><img src="https://matopiba-pet.pages.dev/assets/cat-casa.jpg" alt="Sala decorada"><span>CASA</span><i>→</i></button>
+  <button class="tile" type="button" data-cat="cozinha"><img src="https://matopiba-pet.pages.dev/assets/cat-cozinha.jpg" alt="Cozinha organizada"><span>COZINHA</span><i>→</i></button>
+</nav>
+
+<div class="strip">
+  <span><b>✓</b> ENTREGA RÁPIDA</span>
+  <span><b>✓</b> COMPRA PROTEGIDA</span>
+  <span><b>✓</b> WHATSAPP</span>
+</div>
+
+<main class="shop" id="ofertas">
+  <div class="shop-head">
+    <h2>Ofertas <span>da semana</span></h2>
+    <label class="search">
+      <span class="sr-only">Buscar produtos</span>
+      <input id="searchInput" type="search" placeholder="O que você está procurando?" autocomplete="off">
+    </label>
+  </div>
+  <div class="chips" role="tablist" aria-label="Filtrar por categoria">
+    <button type="button" class="chip active" data-filter="todos">Todos</button>
+    <button type="button" class="chip" data-filter="pet">Pet</button>
+    <button type="button" class="chip" data-filter="casa">Casa</button>
+    <button type="button" class="chip" data-filter="cozinha">Cozinha</button>
+  </div>
+  <p class="empty" id="emptyMsg" hidden>Nenhum produto encontrado. Tente outra busca.</p>
+  <div class="grid" id="productGrid"></div>
+</main>
+
+<footer class="foot">
+  <svg class="paw" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><ellipse cx="5.2" cy="11" rx="2" ry="2.6" transform="rotate(-18 5.2 11)"/><ellipse cx="9" cy="7.6" rx="2.1" ry="2.8" transform="rotate(-6 9 7.6)"/><ellipse cx="15" cy="7.6" rx="2.1" ry="2.8" transform="rotate(6 15 7.6)"/><ellipse cx="18.8" cy="11" rx="2" ry="2.6" transform="rotate(18 18.8 11)"/></svg>
+  <p><strong>MATOPIBA PET &amp; UTILIDADES</strong><br>Seu pet, sua casa, tudo em um só lugar.</p>
+  <p class="foot-small">Pagamento e entrega finalizados com segurança na nossa loja oficial.</p>
+</footer>
+
+<div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+<aside class="drawer" id="cartDrawer" aria-label="Carrinho" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>Seu carrinho</h2>
+    <button type="button" id="closeCart" aria-label="Fechar carrinho">✕</button>
+  </div>
+  <div class="drawer-items" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+    <a class="btn-checkout" id="checkoutBtn" href="https://matopibapet.lojavirtualnuvem.com.br/" target="_blank" rel="noopener">Finalizar compra →</a>
+    <p class="drawer-note">Você finaliza o pagamento com segurança na nossa loja oficial.</p>
+  </div>
+</aside>
+
+<script src="produtos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
