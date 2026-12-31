@@ -19,8 +19,8 @@ img{max-width:100%}
 
 /* Hero */
 .hero{position:relative}
-.hero-img{width:100%;height:min(78svh,640px);object-fit:cover;object-position:center 30%;display:block}
-.hero-ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,43,20,0) 32%,rgba(4,43,20,.88) 88%);display:flex;flex-direction:column;justify-content:flex-end;padding:24px 20px 30px;color:#fff}
+.hero-img{width:100%;height:auto;display:block}
+.hero-ov{position:absolute;inset:0}.hero-ov h1,.hero-ov p{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.hero-ov .btn-lima{position:absolute;left:3.8%;top:59.5%;width:29%;height:7.5%;opacity:0}
 .hero-ov h1{font-size:clamp(42px,11vw,84px);font-weight:900;line-height:.98;letter-spacing:-1px}
 .hero-ov h1 em{color:var(--lima);font-style:normal}
 .hero-ov p{font-size:clamp(15px,4vw,19px);margin:12px 0 18px;font-weight:600}
